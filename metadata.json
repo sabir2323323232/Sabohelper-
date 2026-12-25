@@ -1,0 +1,6 @@
+{
+  "name": "Sabo Helper",
+  "description": "Smart neighborhood bazaar companion for customers and shop owners — nearby shops, flash deals, receipt vault, instant POS billing, inventory alerts, udhaar ledger, and AI helper tools.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
